@@ -1,0 +1,20 @@
+[
+  { "id": "ord_0001", "number": "ORD-0001", "customerId": "cus_greenfield", "locationId": "loc_gf_hebbal", "deliveryDate": "@today", "status": "confirmed", "source": "client", "notes": "", "placedByUserId": "usr_greenfield",
+    "lines": [ { "itemId": "itm_001", "qty": 70 }, { "itemId": "itm_002", "qty": 50 }, { "itemId": "itm_003", "qty": 60 }, { "itemId": "itm_006", "qty": 6 }, { "itemId": "itm_007", "qty": 2 }, { "itemId": "itm_013", "qty": 10 }, { "itemId": "itm_014", "qty": 5 }, { "itemId": "itm_020", "qty": 2 } ],
+    "statusHistory": [ { "status": "placed", "at": "@today-1T18:20:00.000Z", "byUserId": "usr_greenfield" }, { "status": "confirmed", "at": "@today-1T19:05:00.000Z", "byUserId": "usr_owner" } ], "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "ord_0002", "number": "ORD-0002", "customerId": "cus_greenfield", "locationId": "loc_gf_whitefield", "deliveryDate": "@today", "status": "placed", "source": "client", "notes": "Please send fresh coriander", "placedByUserId": "usr_greenfield",
+    "lines": [ { "itemId": "itm_001", "qty": 40 }, { "itemId": "itm_003", "qty": 30 }, { "itemId": "itm_006", "qty": 4 }, { "itemId": "itm_022", "qty": 35 }, { "itemId": "itm_032", "qty": 80 } ],
+    "statusHistory": [ { "status": "placed", "at": "@today-1T20:10:00.000Z", "byUserId": "usr_greenfield" } ], "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "ord_0003", "number": "ORD-0003", "customerId": "cus_sunrise", "locationId": "loc_sr_main", "deliveryDate": "@today", "status": "placed", "source": "whatsapp", "notes": "", "placedByUserId": "usr_owner",
+    "lines": [ { "itemId": "itm_002", "qty": 25 }, { "itemId": "itm_013", "qty": 8 }, { "itemId": "itm_016", "qty": 10 }, { "itemId": "itm_051", "qty": 20 } ],
+    "statusHistory": [ { "status": "placed", "at": "@today-1T21:00:00.000Z", "byUserId": "usr_owner" } ], "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "ord_0004", "number": "ORD-0004", "customerId": "cus_metro", "locationId": "loc_mt_campus", "deliveryDate": "@today", "status": "packed", "source": "owner", "notes": "", "placedByUserId": "usr_owner",
+    "lines": [ { "itemId": "itm_001", "qty": 30 }, { "itemId": "itm_002", "qty": 30 }, { "itemId": "itm_003", "qty": 20 }, { "itemId": "itm_060", "qty": 300 } ],
+    "statusHistory": [ { "status": "placed", "at": "@today-1T17:00:00.000Z", "byUserId": "usr_owner" }, { "status": "confirmed", "at": "@today-1T17:30:00.000Z", "byUserId": "usr_owner" }, { "status": "packed", "at": "@todayT01:00:00.000Z", "byUserId": "usr_owner" } ], "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "ord_0005", "number": "ORD-0005", "customerId": "cus_greenfield", "locationId": "loc_gf_yelahanka", "deliveryDate": "@today+1", "status": "placed", "source": "client", "notes": "", "placedByUserId": "usr_greenfield",
+    "lines": [ { "itemId": "itm_001", "qty": 20 }, { "itemId": "itm_003", "qty": 20 }, { "itemId": "itm_050", "qty": 10 } ],
+    "statusHistory": [ { "status": "placed", "at": "@todayT06:00:00.000Z", "byUserId": "usr_greenfield" } ], "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "ord_0006", "number": "ORD-0006", "customerId": "cus_greenfield", "locationId": "loc_gf_hebbal", "deliveryDate": "@today-1", "status": "delivered", "source": "client", "notes": "", "invoiceId": "inv_5732", "placedByUserId": "usr_greenfield",
+    "lines": [ { "itemId": "itm_001", "qty": 65 }, { "itemId": "itm_002", "qty": 45 }, { "itemId": "itm_003", "qty": 55 } ],
+    "statusHistory": [ { "status": "placed", "at": "@today-2T18:00:00.000Z", "byUserId": "usr_greenfield" }, { "status": "delivered", "at": "@today-1T07:00:00.000Z", "byUserId": "usr_owner" } ], "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" }
+]

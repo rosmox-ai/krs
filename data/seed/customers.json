@@ -1,0 +1,7 @@
+[
+  { "id": "cus_greenfield", "name": "Greenfield Hospitals", "phone": "9800000010", "email": "", "address": "Bengaluru", "billingType": "credit", "openingBalance": 42500, "notes": "", "active": true, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "cus_sunrise", "name": "Sunrise International School", "phone": "9800000020", "email": "", "address": "Kolar", "billingType": "credit", "openingBalance": 0, "notes": "", "active": true, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "cus_metro", "name": "Metro Institute of Management", "phone": "9800000030", "email": "", "address": "Bengaluru", "billingType": "credit", "openingBalance": 18200, "notes": "", "active": true, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "cus_lakeview", "name": "Lakeview Cafe", "phone": "9800000040", "email": "", "address": "Indiranagar, Bengaluru", "billingType": "cash", "openingBalance": 0, "notes": "", "active": true, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "cus_sai", "name": "Hotel Sai Residency", "phone": "9800000050", "email": "", "address": "Kolar", "billingType": "cash", "openingBalance": 0, "notes": "", "active": true, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" }
+]

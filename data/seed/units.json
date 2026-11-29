@@ -1,0 +1,6 @@
+[
+  { "id": "kg", "name": "Kilogram", "symbol": "Kg", "allowDecimal": true, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "pc", "name": "Piece", "symbol": "Pc", "allowDecimal": false, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "bunch", "name": "Bunch", "symbol": "Bunch", "allowDecimal": false, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "bag", "name": "Bag", "symbol": "Bag", "allowDecimal": false, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" }
+]

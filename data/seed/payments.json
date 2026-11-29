@@ -1,0 +1,14 @@
+[
+  {
+    "id": "pay_0001",
+    "customerId": "cus_greenfield",
+    "date": "@today-10",
+    "amount": 20000,
+    "mode": "upi",
+    "reference": "UPI 4417",
+    "notes": "",
+    "invoiceId": null,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  }
+]

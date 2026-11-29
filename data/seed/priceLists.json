@@ -1,0 +1,570 @@
+[
+  {
+    "id": "prl_greenfield_cur",
+    "name": "Greenfield – Current month",
+    "customerId": "cus_greenfield",
+    "validFrom": "@monthStart",
+    "validTo": "@today+1",
+    "entries": [
+      {
+        "itemId": "itm_001",
+        "rate": 54
+      },
+      {
+        "itemId": "itm_002",
+        "rate": 19
+      },
+      {
+        "itemId": "itm_003",
+        "rate": 28
+      },
+      {
+        "itemId": "itm_004",
+        "rate": 107
+      },
+      {
+        "itemId": "itm_005",
+        "rate": 136
+      },
+      {
+        "itemId": "itm_006",
+        "rate": 39
+      },
+      {
+        "itemId": "itm_007",
+        "rate": 39
+      },
+      {
+        "itemId": "itm_008",
+        "rate": 49
+      },
+      {
+        "itemId": "itm_009",
+        "rate": 33
+      },
+      {
+        "itemId": "itm_010",
+        "rate": 39
+      },
+      {
+        "itemId": "itm_011",
+        "rate": 39
+      },
+      {
+        "itemId": "itm_012",
+        "rate": 63
+      },
+      {
+        "itemId": "itm_013",
+        "rate": 39
+      },
+      {
+        "itemId": "itm_014",
+        "rate": 77
+      },
+      {
+        "itemId": "itm_015",
+        "rate": 54
+      },
+      {
+        "itemId": "itm_016",
+        "rate": 22
+      },
+      {
+        "itemId": "itm_017",
+        "rate": 26
+      },
+      {
+        "itemId": "itm_018",
+        "rate": 26
+      },
+      {
+        "itemId": "itm_019",
+        "rate": 26
+      },
+      {
+        "itemId": "itm_020",
+        "rate": 49
+      },
+      {
+        "itemId": "itm_021",
+        "rate": 38
+      },
+      {
+        "itemId": "itm_022",
+        "rate": 24
+      },
+      {
+        "itemId": "itm_023",
+        "rate": 116
+      },
+      {
+        "itemId": "itm_024",
+        "rate": 29
+      },
+      {
+        "itemId": "itm_025",
+        "rate": 29
+      },
+      {
+        "itemId": "itm_026",
+        "rate": 22
+      },
+      {
+        "itemId": "itm_027",
+        "rate": 141
+      },
+      {
+        "itemId": "itm_028",
+        "rate": 49
+      },
+      {
+        "itemId": "itm_029",
+        "rate": 66
+      },
+      {
+        "itemId": "itm_030",
+        "rate": 53
+      },
+      {
+        "itemId": "itm_031",
+        "rate": 16
+      },
+      {
+        "itemId": "itm_032",
+        "rate": 26
+      },
+      {
+        "itemId": "itm_033",
+        "rate": 36
+      },
+      {
+        "itemId": "itm_034",
+        "rate": 25
+      },
+      {
+        "itemId": "itm_035",
+        "rate": 24
+      }
+    ],
+    "notes": "Monthly contract rates",
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "prl_greenfield_next",
+    "name": "Greenfield – Next month",
+    "customerId": "cus_greenfield",
+    "validFrom": "@today+2",
+    "validTo": "@today+32",
+    "entries": [
+      {
+        "itemId": "itm_001",
+        "rate": 57
+      },
+      {
+        "itemId": "itm_002",
+        "rate": 20
+      },
+      {
+        "itemId": "itm_003",
+        "rate": 30
+      },
+      {
+        "itemId": "itm_004",
+        "rate": 112
+      },
+      {
+        "itemId": "itm_005",
+        "rate": 143
+      },
+      {
+        "itemId": "itm_006",
+        "rate": 41
+      },
+      {
+        "itemId": "itm_007",
+        "rate": 41
+      },
+      {
+        "itemId": "itm_008",
+        "rate": 51
+      },
+      {
+        "itemId": "itm_009",
+        "rate": 35
+      },
+      {
+        "itemId": "itm_010",
+        "rate": 41
+      },
+      {
+        "itemId": "itm_011",
+        "rate": 41
+      },
+      {
+        "itemId": "itm_012",
+        "rate": 66
+      },
+      {
+        "itemId": "itm_013",
+        "rate": 41
+      },
+      {
+        "itemId": "itm_014",
+        "rate": 81
+      },
+      {
+        "itemId": "itm_015",
+        "rate": 57
+      },
+      {
+        "itemId": "itm_016",
+        "rate": 23
+      },
+      {
+        "itemId": "itm_017",
+        "rate": 28
+      },
+      {
+        "itemId": "itm_018",
+        "rate": 28
+      },
+      {
+        "itemId": "itm_019",
+        "rate": 28
+      },
+      {
+        "itemId": "itm_020",
+        "rate": 51
+      },
+      {
+        "itemId": "itm_021",
+        "rate": 40
+      },
+      {
+        "itemId": "itm_022",
+        "rate": 26
+      },
+      {
+        "itemId": "itm_023",
+        "rate": 122
+      },
+      {
+        "itemId": "itm_024",
+        "rate": 31
+      },
+      {
+        "itemId": "itm_025",
+        "rate": 31
+      },
+      {
+        "itemId": "itm_026",
+        "rate": 23
+      },
+      {
+        "itemId": "itm_027",
+        "rate": 148
+      },
+      {
+        "itemId": "itm_028",
+        "rate": 51
+      },
+      {
+        "itemId": "itm_029",
+        "rate": 69
+      },
+      {
+        "itemId": "itm_030",
+        "rate": 56
+      },
+      {
+        "itemId": "itm_031",
+        "rate": 17
+      },
+      {
+        "itemId": "itm_032",
+        "rate": 28
+      },
+      {
+        "itemId": "itm_033",
+        "rate": 38
+      },
+      {
+        "itemId": "itm_034",
+        "rate": 27
+      },
+      {
+        "itemId": "itm_035",
+        "rate": 26
+      }
+    ],
+    "notes": "Agreed for next month",
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "prl_sunrise",
+    "name": "Sunrise School – Term rates",
+    "customerId": "cus_sunrise",
+    "validFrom": "@today-90",
+    "validTo": "@today-4",
+    "entries": [
+      {
+        "itemId": "itm_001",
+        "rate": 53
+      },
+      {
+        "itemId": "itm_002",
+        "rate": 19
+      },
+      {
+        "itemId": "itm_003",
+        "rate": 28
+      },
+      {
+        "itemId": "itm_004",
+        "rate": 105
+      },
+      {
+        "itemId": "itm_005",
+        "rate": 133
+      },
+      {
+        "itemId": "itm_006",
+        "rate": 38
+      },
+      {
+        "itemId": "itm_007",
+        "rate": 38
+      },
+      {
+        "itemId": "itm_008",
+        "rate": 48
+      },
+      {
+        "itemId": "itm_009",
+        "rate": 32
+      },
+      {
+        "itemId": "itm_010",
+        "rate": 38
+      },
+      {
+        "itemId": "itm_011",
+        "rate": 38
+      },
+      {
+        "itemId": "itm_012",
+        "rate": 62
+      },
+      {
+        "itemId": "itm_013",
+        "rate": 38
+      },
+      {
+        "itemId": "itm_014",
+        "rate": 75
+      },
+      {
+        "itemId": "itm_015",
+        "rate": 53
+      },
+      {
+        "itemId": "itm_016",
+        "rate": 22
+      },
+      {
+        "itemId": "itm_017",
+        "rate": 26
+      },
+      {
+        "itemId": "itm_018",
+        "rate": 26
+      },
+      {
+        "itemId": "itm_019",
+        "rate": 26
+      },
+      {
+        "itemId": "itm_020",
+        "rate": 48
+      },
+      {
+        "itemId": "itm_021",
+        "rate": 37
+      },
+      {
+        "itemId": "itm_022",
+        "rate": 24
+      },
+      {
+        "itemId": "itm_023",
+        "rate": 114
+      },
+      {
+        "itemId": "itm_024",
+        "rate": 29
+      },
+      {
+        "itemId": "itm_025",
+        "rate": 29
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "prl_metro",
+    "name": "Metro Institute – Quarter",
+    "customerId": "cus_metro",
+    "validFrom": "@today-60",
+    "validTo": "@today+5",
+    "entries": [
+      {
+        "itemId": "itm_001",
+        "rate": 55
+      },
+      {
+        "itemId": "itm_002",
+        "rate": 20
+      },
+      {
+        "itemId": "itm_003",
+        "rate": 28
+      },
+      {
+        "itemId": "itm_004",
+        "rate": 108
+      },
+      {
+        "itemId": "itm_005",
+        "rate": 137
+      },
+      {
+        "itemId": "itm_006",
+        "rate": 39
+      },
+      {
+        "itemId": "itm_007",
+        "rate": 39
+      },
+      {
+        "itemId": "itm_008",
+        "rate": 49
+      },
+      {
+        "itemId": "itm_009",
+        "rate": 33
+      },
+      {
+        "itemId": "itm_010",
+        "rate": 39
+      },
+      {
+        "itemId": "itm_011",
+        "rate": 39
+      },
+      {
+        "itemId": "itm_012",
+        "rate": 64
+      },
+      {
+        "itemId": "itm_013",
+        "rate": 39
+      },
+      {
+        "itemId": "itm_014",
+        "rate": 77
+      },
+      {
+        "itemId": "itm_015",
+        "rate": 55
+      },
+      {
+        "itemId": "itm_016",
+        "rate": 23
+      },
+      {
+        "itemId": "itm_017",
+        "rate": 26
+      },
+      {
+        "itemId": "itm_018",
+        "rate": 26
+      },
+      {
+        "itemId": "itm_019",
+        "rate": 26
+      },
+      {
+        "itemId": "itm_020",
+        "rate": 49
+      },
+      {
+        "itemId": "itm_021",
+        "rate": 38
+      },
+      {
+        "itemId": "itm_022",
+        "rate": 25
+      },
+      {
+        "itemId": "itm_023",
+        "rate": 118
+      },
+      {
+        "itemId": "itm_024",
+        "rate": 29
+      },
+      {
+        "itemId": "itm_025",
+        "rate": 29
+      },
+      {
+        "itemId": "itm_026",
+        "rate": 23
+      },
+      {
+        "itemId": "itm_027",
+        "rate": 142
+      },
+      {
+        "itemId": "itm_028",
+        "rate": 49
+      },
+      {
+        "itemId": "itm_029",
+        "rate": 67
+      },
+      {
+        "itemId": "itm_030",
+        "rate": 54
+      },
+      {
+        "itemId": "itm_031",
+        "rate": 17
+      },
+      {
+        "itemId": "itm_032",
+        "rate": 26
+      },
+      {
+        "itemId": "itm_033",
+        "rate": 36
+      },
+      {
+        "itemId": "itm_034",
+        "rate": 25
+      },
+      {
+        "itemId": "itm_035",
+        "rate": 25
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  }
+]

@@ -1,0 +1,928 @@
+[
+  {
+    "id": "itm_001",
+    "code": "1",
+    "name": "Onion",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 56,
+    "active": true,
+    "sortOrder": 1,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "pyaz",
+      "eerulli",
+      "onions",
+      "kanda"
+    ]
+  },
+  {
+    "id": "itm_002",
+    "code": "2",
+    "name": "Potato",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 20,
+    "active": true,
+    "sortOrder": 2,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "aloo",
+      "alu",
+      "batata",
+      "potatoes"
+    ]
+  },
+  {
+    "id": "itm_003",
+    "code": "3",
+    "name": "Tomato",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 29,
+    "active": true,
+    "sortOrder": 3,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "tamatar",
+      "tomatoes",
+      "tomatos"
+    ]
+  },
+  {
+    "id": "itm_004",
+    "code": "4",
+    "name": "Ginger",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 110,
+    "active": true,
+    "sortOrder": 4,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "adrak",
+      "shunti"
+    ]
+  },
+  {
+    "id": "itm_005",
+    "code": "5",
+    "name": "Garlic",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 140,
+    "active": true,
+    "sortOrder": 5,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "lehsun",
+      "lahsun",
+      "bellulli"
+    ]
+  },
+  {
+    "id": "itm_006",
+    "code": "6",
+    "name": "Coriander",
+    "categoryId": "cat_leafy",
+    "unitId": "kg",
+    "defaultRate": 40,
+    "active": true,
+    "sortOrder": 6,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "dhaniya",
+      "kothambari",
+      "cilantro",
+      "coriander leaves"
+    ]
+  },
+  {
+    "id": "itm_007",
+    "code": "7",
+    "name": "Mint",
+    "categoryId": "cat_leafy",
+    "unitId": "kg",
+    "defaultRate": 40,
+    "active": true,
+    "sortOrder": 7,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "pudina"
+    ]
+  },
+  {
+    "id": "itm_008",
+    "code": "8",
+    "name": "Curry Leaves",
+    "categoryId": "cat_leafy",
+    "unitId": "kg",
+    "defaultRate": 50,
+    "active": true,
+    "sortOrder": 8,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "kadi patta",
+      "karibevu",
+      "curry leaf"
+    ]
+  },
+  {
+    "id": "itm_009",
+    "code": "9",
+    "name": "Palak",
+    "categoryId": "cat_leafy",
+    "unitId": "kg",
+    "defaultRate": 34,
+    "active": true,
+    "sortOrder": 9,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "spinach"
+    ]
+  },
+  {
+    "id": "itm_010",
+    "code": "10",
+    "name": "Dhantu Leaves",
+    "categoryId": "cat_leafy",
+    "unitId": "kg",
+    "defaultRate": 40,
+    "active": true,
+    "sortOrder": 10,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_011",
+    "code": "11",
+    "name": "Methi Leaves",
+    "categoryId": "cat_leafy",
+    "unitId": "kg",
+    "defaultRate": 40,
+    "active": true,
+    "sortOrder": 11,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "methi",
+      "menthya"
+    ]
+  },
+  {
+    "id": "itm_012",
+    "code": "12",
+    "name": "Sabbasige Leaves",
+    "categoryId": "cat_leafy",
+    "unitId": "kg",
+    "defaultRate": 65,
+    "active": true,
+    "sortOrder": 12,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_013",
+    "code": "13",
+    "name": "Carrot",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 40,
+    "active": true,
+    "sortOrder": 13,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "gajar",
+      "carrots"
+    ]
+  },
+  {
+    "id": "itm_014",
+    "code": "14",
+    "name": "Beans",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 79,
+    "active": true,
+    "sortOrder": 14,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_015",
+    "code": "15",
+    "name": "Capsicum",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 56,
+    "active": true,
+    "sortOrder": 15,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "shimla mirch",
+      "bell pepper"
+    ]
+  },
+  {
+    "id": "itm_016",
+    "code": "16",
+    "name": "Bottle Gourd",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 23,
+    "active": true,
+    "sortOrder": 16,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "lauki",
+      "sorekai",
+      "dudhi"
+    ]
+  },
+  {
+    "id": "itm_017",
+    "code": "17",
+    "name": "Ridge Gourd",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 27,
+    "active": true,
+    "sortOrder": 17,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "turai",
+      "heerekai"
+    ]
+  },
+  {
+    "id": "itm_018",
+    "code": "18",
+    "name": "Bitter Gourd",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 27,
+    "active": true,
+    "sortOrder": 18,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "karela",
+      "hagalakai"
+    ]
+  },
+  {
+    "id": "itm_019",
+    "code": "19",
+    "name": "Snake Gourd",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 27,
+    "active": true,
+    "sortOrder": 19,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "padavalakai"
+    ]
+  },
+  {
+    "id": "itm_020",
+    "code": "20",
+    "name": "Green Chilli",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 50,
+    "active": true,
+    "sortOrder": 20,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "chilli",
+      "hari mirch",
+      "mirchi",
+      "green chillies",
+      "menasinakai"
+    ]
+  },
+  {
+    "id": "itm_021",
+    "code": "21",
+    "name": "Gobi (Peeled/Bag)",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 39,
+    "active": true,
+    "sortOrder": 21,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "gobi",
+      "cauliflower",
+      "phool gobi"
+    ]
+  },
+  {
+    "id": "itm_022",
+    "code": "22",
+    "name": "Cabbage",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 25,
+    "active": true,
+    "sortOrder": 22,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "patta gobi",
+      "kosu"
+    ]
+  },
+  {
+    "id": "itm_023",
+    "code": "23",
+    "name": "Lemon",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 120,
+    "active": true,
+    "sortOrder": 23,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "nimbu",
+      "lime",
+      "lemons"
+    ]
+  },
+  {
+    "id": "itm_024",
+    "code": "24",
+    "name": "Chow-Chow",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 30,
+    "active": true,
+    "sortOrder": 24,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "chayote",
+      "seemebadnekai"
+    ]
+  },
+  {
+    "id": "itm_025",
+    "code": "25",
+    "name": "Brinjal (Round)",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 30,
+    "active": true,
+    "sortOrder": 25,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "baingan",
+      "badnekai",
+      "eggplant"
+    ]
+  },
+  {
+    "id": "itm_026",
+    "code": "26",
+    "name": "Brinjal (Long)",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 23,
+    "active": true,
+    "sortOrder": 26,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_027",
+    "code": "27",
+    "name": "Drumstick",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 145,
+    "active": true,
+    "sortOrder": 27,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "drumsticks",
+      "nugge",
+      "moringa"
+    ]
+  },
+  {
+    "id": "itm_028",
+    "code": "28",
+    "name": "Raw Banana",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 50,
+    "active": true,
+    "sortOrder": 28,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "kacha kela",
+      "plantain"
+    ]
+  },
+  {
+    "id": "itm_029",
+    "code": "29",
+    "name": "Coconut",
+    "categoryId": "cat_other",
+    "unitId": "kg",
+    "defaultRate": 68,
+    "active": true,
+    "sortOrder": 29,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_030",
+    "code": "30",
+    "name": "Bajji Chilli",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 55,
+    "active": true,
+    "sortOrder": 30,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_031",
+    "code": "31",
+    "name": "Mangalore Cucumber",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 17,
+    "active": true,
+    "sortOrder": 31,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_032",
+    "code": "32",
+    "name": "Cucumber",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 27,
+    "active": true,
+    "sortOrder": 32,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "kheera",
+      "southekai"
+    ]
+  },
+  {
+    "id": "itm_033",
+    "code": "33",
+    "name": "Knol-Khol",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 37,
+    "active": true,
+    "sortOrder": 33,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_034",
+    "code": "34",
+    "name": "Radish",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 26,
+    "active": true,
+    "sortOrder": 34,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "mooli",
+      "mullangi"
+    ]
+  },
+  {
+    "id": "itm_035",
+    "code": "35",
+    "name": "Beetroot",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 25,
+    "active": true,
+    "sortOrder": 35,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "beet"
+    ]
+  },
+  {
+    "id": "itm_036",
+    "code": "36",
+    "name": "Tondli",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 40,
+    "active": true,
+    "sortOrder": 36,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "tindora",
+      "ivy gourd",
+      "tondekai"
+    ]
+  },
+  {
+    "id": "itm_037",
+    "code": "37",
+    "name": "Cluster Beans",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 45,
+    "active": true,
+    "sortOrder": 37,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "gawar",
+      "guar",
+      "gorikai"
+    ]
+  },
+  {
+    "id": "itm_038",
+    "code": "38",
+    "name": "Broad Beans",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 60,
+    "active": true,
+    "sortOrder": 38,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_039",
+    "code": "39",
+    "name": "Ladies Finger",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 42,
+    "active": true,
+    "sortOrder": 39,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "bhindi",
+      "okra",
+      "bendekai",
+      "lady finger"
+    ]
+  },
+  {
+    "id": "itm_040",
+    "code": "40",
+    "name": "Yam",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 48,
+    "active": true,
+    "sortOrder": 40,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "suran"
+    ]
+  },
+  {
+    "id": "itm_041",
+    "code": "41",
+    "name": "White Pumpkin",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 17,
+    "active": true,
+    "sortOrder": 41,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_042",
+    "code": "42",
+    "name": "Red Pumpkin",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 22,
+    "active": true,
+    "sortOrder": 42,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_043",
+    "code": "43",
+    "name": "Green Peas",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 90,
+    "active": true,
+    "sortOrder": 43,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "matar",
+      "peas",
+      "batani"
+    ]
+  },
+  {
+    "id": "itm_044",
+    "code": "44",
+    "name": "Sweet Corn",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 60,
+    "active": true,
+    "sortOrder": 44,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_045",
+    "code": "45",
+    "name": "Sambar Onion",
+    "categoryId": "cat_veg",
+    "unitId": "kg",
+    "defaultRate": 70,
+    "active": true,
+    "sortOrder": 45,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "shallots",
+      "small onion",
+      "sambar onions"
+    ]
+  },
+  {
+    "id": "itm_046",
+    "code": "46",
+    "name": "Banana Leaf",
+    "categoryId": "cat_other",
+    "unitId": "pc",
+    "defaultRate": 4,
+    "active": true,
+    "sortOrder": 46,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_047",
+    "code": "47",
+    "name": "Banana Green",
+    "categoryId": "cat_fruit",
+    "unitId": "kg",
+    "defaultRate": 38,
+    "active": true,
+    "sortOrder": 47,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_048",
+    "code": "48",
+    "name": "Banana Yelakki",
+    "categoryId": "cat_fruit",
+    "unitId": "kg",
+    "defaultRate": 70,
+    "active": true,
+    "sortOrder": 48,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "yelakki",
+      "elakki",
+      "yelakki banana"
+    ]
+  },
+  {
+    "id": "itm_049",
+    "code": "49",
+    "name": "Tender Coconut",
+    "categoryId": "cat_other",
+    "unitId": "pc",
+    "defaultRate": 45,
+    "active": true,
+    "sortOrder": 49,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_050",
+    "code": "50",
+    "name": "Apple",
+    "categoryId": "cat_fruit",
+    "unitId": "kg",
+    "defaultRate": 160,
+    "active": true,
+    "sortOrder": 50,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "apples",
+      "seb"
+    ]
+  },
+  {
+    "id": "itm_051",
+    "code": "51",
+    "name": "Pineapple",
+    "categoryId": "cat_fruit",
+    "unitId": "kg",
+    "defaultRate": 45,
+    "active": true,
+    "sortOrder": 51,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_052",
+    "code": "52",
+    "name": "Musk Melon",
+    "categoryId": "cat_fruit",
+    "unitId": "kg",
+    "defaultRate": 36,
+    "active": true,
+    "sortOrder": 52,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "muskmelon",
+      "kharbuja"
+    ]
+  },
+  {
+    "id": "itm_053",
+    "code": "53",
+    "name": "Orange",
+    "categoryId": "cat_fruit",
+    "unitId": "kg",
+    "defaultRate": 80,
+    "active": true,
+    "sortOrder": 53,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_054",
+    "code": "54",
+    "name": "Water Melon",
+    "categoryId": "cat_fruit",
+    "unitId": "kg",
+    "defaultRate": 22,
+    "active": true,
+    "sortOrder": 54,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "watermelon",
+      "tarbooz"
+    ]
+  },
+  {
+    "id": "itm_055",
+    "code": "55",
+    "name": "Pomegranate",
+    "categoryId": "cat_fruit",
+    "unitId": "kg",
+    "defaultRate": 180,
+    "active": true,
+    "sortOrder": 55,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "anar",
+      "dalimbe"
+    ]
+  },
+  {
+    "id": "itm_056",
+    "code": "56",
+    "name": "Sweet Lime",
+    "categoryId": "cat_fruit",
+    "unitId": "kg",
+    "defaultRate": 70,
+    "active": true,
+    "sortOrder": 56,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "mosambi"
+    ]
+  },
+  {
+    "id": "itm_057",
+    "code": "57",
+    "name": "Papaya",
+    "categoryId": "cat_fruit",
+    "unitId": "kg",
+    "defaultRate": 35,
+    "active": true,
+    "sortOrder": 57,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": []
+  },
+  {
+    "id": "itm_058",
+    "code": "58",
+    "name": "Grapes Green",
+    "categoryId": "cat_fruit",
+    "unitId": "kg",
+    "defaultRate": 110,
+    "active": true,
+    "sortOrder": 58,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "grapes",
+      "angoor"
+    ]
+  },
+  {
+    "id": "itm_059",
+    "code": "59",
+    "name": "Guava",
+    "categoryId": "cat_fruit",
+    "unitId": "kg",
+    "defaultRate": 60,
+    "active": true,
+    "sortOrder": 59,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "amrood",
+      "peru",
+      "seebe"
+    ]
+  },
+  {
+    "id": "itm_060",
+    "code": "60",
+    "name": "Egg",
+    "categoryId": "cat_other",
+    "unitId": "pc",
+    "defaultRate": 6.5,
+    "active": true,
+    "sortOrder": 60,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z",
+    "aliases": [
+      "eggs",
+      "anda",
+      "motte"
+    ]
+  }
+]

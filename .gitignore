@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# prototype data written at runtime
+/data/runtime/
+
+!.env.example
+
+# Client material (photos of the old app and order book): keep local only
+/legacy-software/

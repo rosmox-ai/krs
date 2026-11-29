@@ -1,0 +1,50 @@
+[
+  {
+    "id": "inv_5732",
+    "number": "KRS-2026/27/5732",
+    "financialYear": "2026-27",
+    "date": "@today-1",
+    "deliveryDate": "@today-1",
+    "customerId": "cus_greenfield",
+    "locationId": "loc_gf_hebbal",
+    "orderIds": [
+      "ord_0006"
+    ],
+    "paymentType": "credit",
+    "lines": [
+      {
+        "itemId": "itm_001",
+        "name": "Onion",
+        "unit": "Kg",
+        "qty": 65,
+        "rate": 54,
+        "amount": 3510
+      },
+      {
+        "itemId": "itm_002",
+        "name": "Potato",
+        "unit": "Kg",
+        "qty": 45,
+        "rate": 19,
+        "amount": 855
+      },
+      {
+        "itemId": "itm_003",
+        "name": "Tomato",
+        "unit": "Kg",
+        "qty": 55,
+        "rate": 28,
+        "amount": 1540
+      }
+    ],
+    "subtotal": 5905,
+    "discount": 0,
+    "roundOff": 0,
+    "total": 5905,
+    "paymentId": null,
+    "status": "issued",
+    "notes": "",
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  }
+]

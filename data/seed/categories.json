@@ -1,0 +1,6 @@
+[
+  { "id": "cat_veg", "name": "Vegetables", "sortOrder": 1, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "cat_leafy", "name": "Leafy Greens", "sortOrder": 2, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "cat_fruit", "name": "Fruits", "sortOrder": 3, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "cat_other", "name": "Others", "sortOrder": 4, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" }
+]

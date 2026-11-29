@@ -1,0 +1,5 @@
+[
+  { "id": "usr_owner", "name": "Owner", "phone": "9900000001", "pinHash": "scrypt$64db78d93b584534$6c2ad4c51d3b8ee421430664aa2dea0e54f66fa266c43d2032752fc61c042fbc", "role": "owner", "customerId": null, "active": true, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "usr_greenfield", "name": "Ravi (Greenfield Hospitals)", "phone": "9900000002", "pinHash": "scrypt$6cd561a144a9cc17$9f8e32bb19c91eda084c3be191af5f7389a583546b8d3b3d0f424370b77d13c4", "role": "client", "customerId": "cus_greenfield", "active": true, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" },
+  { "id": "usr_sunrise", "name": "Meena (Sunrise School)", "phone": "9900000003", "pinHash": "scrypt$d82738d1616aa809$eb74dbe9002e9fe9ccf54b623b9eb2bcd1e65bf625f2e790f78f0f6ea3ddf58b", "role": "client", "customerId": "cus_sunrise", "active": true, "createdAt": "2026-04-01T00:00:00.000Z", "updatedAt": "2026-04-01T00:00:00.000Z" }
+]
