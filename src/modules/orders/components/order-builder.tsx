@@ -29,8 +29,8 @@ export type OpenOrderRef = { id: string; number: string; locationId: string; del
 
 /**
  * Pick items and quantities for one delivery. Used by customers (portal)
- * and the owner (new and edit). Rates follow the customer's price list for
- * the chosen delivery date.
+ * and the owner (new and edit). Only the owner sees rates: they follow the
+ * customer's price list for the chosen delivery date.
  */
 export function OrderBuilder({
   mode,
@@ -66,6 +66,7 @@ export function OrderBuilder({
   const [category, setCategory] = useState("all");
   const [state, setState] = useState<FormState>({});
   const [pending, startTransition] = useTransition();
+  const isClient = mode === "client";
 
   const list = pickPriceList(priceLists, draft.customerId, draft.deliveryDate);
   const rateOf = (item: ItemRow) => resolveRate(item, list).rate;
@@ -125,8 +126,6 @@ export function OrderBuilder({
     startTransition(async () => setState((await action(payload)) ?? {}));
   }
 
-  const isClient = mode === "client";
-
   return (
     <div className="space-y-4">
       <Card>
@@ -162,7 +161,7 @@ export function OrderBuilder({
         <Card>
           <CardHeader
             title="Items"
-            description={list ? `Rates from your price list "${list.name}"` : "Standard rates"}
+            description={isClient ? undefined : list ? `Rates from price list "${list.name}"` : "Standard rates"}
             action={
               last && selected.length === 0 ? (
                 <Button type="button" variant="soft" size="sm" onClick={repeatLast}>
@@ -207,11 +206,17 @@ export function OrderBuilder({
                         <div className={cn("truncate", Number(qty) > 0 ? "font-semibold" : "font-medium")}>
                           {item.name}
                         </div>
-                        <div className="tabular text-xs text-muted">
-                          {formatMoney(rateOf(item))} / {item.unitSymbol}
-                          {Number(qty) > 0 ? (
-                            <span className="text-foreground"> · {formatMoney(rateOf(item) * Number(qty))}</span>
-                          ) : null}
+                        <div className={cn("tabular text-xs text-muted", isClient && "sm:hidden")}>
+                          {isClient ? (
+                            item.unitSymbol
+                          ) : (
+                            <>
+                              {formatMoney(rateOf(item))} / {item.unitSymbol}
+                              {Number(qty) > 0 ? (
+                                <span className="text-foreground"> · {formatMoney(rateOf(item) * Number(qty))}</span>
+                              ) : null}
+                            </>
+                          )}
                         </div>
                       </div>
                       <span className="hidden w-10 text-right text-xs text-muted sm:block">{item.unitSymbol}</span>
@@ -261,7 +266,7 @@ export function OrderBuilder({
             </div>
             <div className="tabular truncate text-xs opacity-75">
               {selected.length
-                ? `About ${formatMoney(total)} · ${selected
+                ? `${isClient ? "" : `About ${formatMoney(total)} · `}${selected
                     .slice(0, 3)
                     .map((i) => `${i.name} ${formatQty(Number(draft.qty[i.id]))}`)
                     .join(", ")}${selected.length > 3 ? "…" : ""}`

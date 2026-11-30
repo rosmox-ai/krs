@@ -1,6 +1,6 @@
 "use client";
 
-import { ClipboardList, Home, Plus, Tags, Wallet } from "lucide-react";
+import { ClipboardList, Home, Plus } from "lucide-react";
 
 import { TabBarLink, TopNavLink, type NavItem } from "@/components/layout/nav-link";
 
@@ -8,8 +8,6 @@ const items: NavItem[] = [
   { href: "/portal", label: "Home", icon: Home, exact: true },
   { href: "/portal/new", label: "New order", icon: Plus },
   { href: "/portal/orders", label: "My orders", icon: ClipboardList },
-  { href: "/portal/prices", label: "Prices", icon: Tags },
-  { href: "/portal/account", label: "Account", icon: Wallet },
 ];
 
 export function PortalTopNav() {

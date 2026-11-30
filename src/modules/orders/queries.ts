@@ -123,7 +123,8 @@ export async function getLastOrderForLocation(locationId: string) {
 
 /**
  * Everything the order builder needs. Pass a customer id for the portal
- * (only that customer's data), or nothing for the owner (all customers).
+ * (only that customer's data, and no rates or price lists), or nothing for
+ * the owner (all customers).
  */
 export async function getOrderBuilderData(opts: { customerId?: string; includeItemIds?: string[] } = {}) {
   const [catalog, customers, locations, lists, orders] = await Promise.all([
@@ -139,7 +140,10 @@ export async function getOrderBuilderData(opts: { customerId?: string; includeIt
   ]);
 
   const keep = new Set(opts.includeItemIds ?? []);
-  const items = catalog.items.filter((i) => i.active || keep.has(i.id));
+  // Customers never see rates, so the portal gets none (not even hidden).
+  const items = catalog.items
+    .filter((i) => i.active || keep.has(i.id))
+    .map((i) => (opts.customerId ? { ...i, defaultRate: 0 } : i));
   const customerIds = new Set(customers.map((c) => c.id));
 
   const lastOrders: Record<string, { itemId: string; qty: number }[]> = {};
@@ -154,7 +158,7 @@ export async function getOrderBuilderData(opts: { customerId?: string; includeIt
   return {
     items,
     categories: catalog.categories,
-    priceLists: lists.filter((l) => l.customerId && customerIds.has(l.customerId)),
+    priceLists: opts.customerId ? [] : lists.filter((l) => l.customerId && customerIds.has(l.customerId)),
     customers: customers.map((c) => ({
       id: c.id,
       name: c.name,

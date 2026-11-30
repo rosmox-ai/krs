@@ -10,7 +10,7 @@ Signed in as **Greenfield Hospitals**:
 
 1. **Home** shows the three delivery locations. Tap **Whitefield**.
 2. Delivery is set to **Tomorrow**. Tap **Repeat last order**, then change a couple of quantities with + and −.
-3. Point out the rates: they come from Greenfield's own price list, and the estimate updates as quantities change.
+3. Point out that the customer sees only items and quantities. No rates or price lists are shown on their side; those stay with the owner.
 4. **Place order**. The order shows **New** with the progress steps. It can still be changed or cancelled until it's confirmed.
 
 *Point to make:* no more typing WhatsApp lists into the computer; the customer does it, per location.
@@ -68,7 +68,6 @@ Signed in as **Owner**:
 ## Questions to ask the owner
 
 - Who else needs a login (staff for packing, a driver)?
-- Should customers see rates while ordering, or only on the bill?
 - Is there an order cut-off time (e.g. no changes after 9 pm)?
-- Does he want payments matched to specific bills, or is a running balance enough?
+- Do they want payments matched to specific bills, or is a running balance enough?
 - Which old customers, balances and the last invoice number should we load before going live?

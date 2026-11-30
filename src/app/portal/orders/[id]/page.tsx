@@ -1,4 +1,4 @@
-import { CheckCircle2, MapPin, Pencil, ReceiptText, RotateCcw } from "lucide-react";
+import { CheckCircle2, MapPin, Pencil, RotateCcw } from "lucide-react";
 import { notFound } from "next/navigation";
 
 import { ButtonLink } from "@/components/ui/button";
@@ -21,7 +21,7 @@ export default async function PortalOrderPage({ params, searchParams }: PageProp
   const detail = await getOrderDetail(id);
   // Another customer's order looks the same as a missing one.
   if (!detail || detail.order.customerId !== user.customerId) notFound();
-  const { order, location, lines, estimatedTotal, history } = detail;
+  const { order, location, lines, history } = detail;
   const editable = customerCanEdit(order.status);
 
   return (
@@ -40,11 +40,6 @@ export default async function PortalOrderPage({ params, searchParams }: PageProp
         }
         actions={
           <>
-            {order.invoiceId ? (
-              <ButtonLink href={`/portal/invoices/${order.invoiceId}`}>
-                <ReceiptText /> View invoice
-              </ButtonLink>
-            ) : null}
             <ButtonLink href={`/portal/new?location=${order.locationId}&repeat=${order.id}`} variant="secondary">
               <RotateCcw /> Order again
             </ButtonLink>
@@ -69,7 +64,12 @@ export default async function PortalOrderPage({ params, searchParams }: PageProp
         </CardBody>
       </Card>
 
-      <OrderLinesCard lines={lines} total={estimatedTotal} note={order.notes ? `Note: ${order.notes}` : undefined} />
+      <OrderLinesCard
+        lines={lines}
+        total={0}
+        showPrices={false}
+        note={order.notes ? `Note: ${order.notes}` : undefined}
+      />
 
       {editable ? (
         <div className="mt-4 flex flex-wrap items-center justify-between gap-2">

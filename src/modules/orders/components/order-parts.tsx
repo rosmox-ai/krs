@@ -83,10 +83,13 @@ export function OrderLinesCard({
   lines,
   total,
   note,
+  showPrices = true,
 }: {
   lines: OrderDetailLine[];
   total: number;
   note?: string;
+  /** Off for customers: only the owner sees rates. */
+  showPrices?: boolean;
 }) {
   return (
     <Card>
@@ -97,22 +100,30 @@ export function OrderLinesCard({
             <li key={l.itemId} className="flex items-center gap-3 px-4 py-2.5 sm:px-5">
               <div className="min-w-0 flex-1">
                 <div className="truncate font-medium">{l.name}</div>
-                <div className="tabular text-xs text-muted">
-                  {formatMoney(l.rate)} / {l.unit}
-                </div>
+                {showPrices ? (
+                  <div className="tabular text-xs text-muted">
+                    {formatMoney(l.rate)} / {l.unit}
+                  </div>
+                ) : null}
               </div>
               <div className="tabular w-20 text-right font-semibold">
                 {formatQty(l.qty)} <span className="text-xs font-normal text-muted">{l.unit}</span>
               </div>
-              <div className="tabular hidden w-28 text-right text-sm text-muted sm:block">{formatMoney(l.amount)}</div>
+              {showPrices ? (
+                <div className="tabular hidden w-28 text-right text-sm text-muted sm:block">{formatMoney(l.amount)}</div>
+              ) : null}
             </li>
           ))}
         </ul>
-        <div className="mt-3 flex items-center justify-between border-t border-border pt-3 text-sm">
-          <span className="text-muted">Estimated total</span>
-          <span className="tabular text-base font-semibold">{formatMoney(total)}</span>
-        </div>
-        <p className="mt-1 text-xs text-muted">The invoice shows the final amount for what is delivered.</p>
+        {showPrices ? (
+          <>
+            <div className="mt-3 flex items-center justify-between border-t border-border pt-3 text-sm">
+              <span className="text-muted">Estimated total</span>
+              <span className="tabular text-base font-semibold">{formatMoney(total)}</span>
+            </div>
+            <p className="mt-1 text-xs text-muted">The invoice shows the final amount for what is delivered.</p>
+          </>
+        ) : null}
       </CardBody>
     </Card>
   );

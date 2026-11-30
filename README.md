@@ -2,7 +2,7 @@
 
 A web app for a fruit and vegetable wholesaler, with two sides:
 
-- **Portal** (`/portal`): customers order for each of their locations and follow each order's status.
+- **Portal** (`/portal`): customers order for each of their locations and follow each order's status. They see no prices or bills.
 - **Admin** (`/admin`): the owner handles orders, the daily order sheet, invoices, customer price lists (with expiry dates) and payments.
 
 This is the prototype, and it will grow into the real product. All words in the code are general (items, customers, locations, price lists), so any wholesale business can use it.
@@ -81,7 +81,8 @@ Pages, services and rules stay as they are.
 - **No GST or tax.** Invoices have an optional `taxId` field on the business, but there is no tax calculation.
 - **Price lists.** A customer's price list applies between `validFrom` and `validTo`. Outside those dates, the item's `defaultRate` is used. The owner is warned `priceExpiryWarningDays` days before a list expires. A customer's lists can't overlap; **Renew** copies a list to the next period (optionally +/- a %) and ends the old one the day before the new one starts.
 - **Forms.** Server actions validate with the module's Zod input schema, business rules throw `RuleError` (`src/lib/forms.ts`), and pages refresh with `refresh()` from `next/cache`.
-- **Orders.** Statuses go New → Confirmed → Packed → On the way → Delivered (or Cancelled). Customers can change or cancel only while an order is New. Orders don't store rates; the estimate uses the customer's price list for the delivery date, and the invoice (phase 5) fixes the final rates.
+- **Orders.** Statuses go New → Confirmed → Packed → On the way → Delivered (or Cancelled). Customers can change or cancel only while an order is New. Orders don't store rates; the owner's estimate uses the customer's price list for the delivery date, and the invoice fixes the final rates.
+- **Customers never see rates.** The portal has no prices page, and ordering shows items and quantities only (the portal gets no rates or price lists at all). Rates, price lists and their expiry are owner-only. Customers also don't see invoices, payments or what they owe; the owner sends bills (print/PDF or WhatsApp) from the admin side.
 - **Order sheet.** `modules/orders/sheet.ts` builds the grid for a delivery date from all non-cancelled orders; several orders for one location on one day add up in one column. Ticks are stored as `packed` on each order line. When a location is fully ticked, "Mark packed" moves its orders to Packed.
 - **Billing and balances.** What a customer owes = opening balance + issued invoices − payments (`modules/accounts`). Invoice lines copy the item name, unit and rate, so later price changes never alter a bill. A billed order can't be edited or cancelled; change or cancel the invoice instead (cancelling frees the orders to be billed again and removes a "paid on delivery" payment). Invoice numbers come from the `invoice:<financial year>` counter in `data/seed/counters.json`; set it to the last number used in the old app.
 - **Reports.** `modules/reports` reads issued invoices and payments for a date range; `/admin/reports/export` streams CSV (owner and staff only).
@@ -94,10 +95,10 @@ Pages, services and rules stay as they are.
 ## Build phases
 
 1. **Foundation** ✅ project setup, design system, data layer, seed data, sign-in, both layouts, owner "Today" dashboard, customer home
-2. **Setup screens** ✅ items (inline rate editing), customers with locations and ordering logins, price lists with validity dates, expiry warnings, renewal (+/- %) and overlap checks; customers' Prices page
+2. **Setup screens** ✅ items (inline rate editing), customers with locations and ordering logins, price lists with validity dates, expiry warnings, renewal (+/- %) and overlap checks
 3. **Ordering** ✅ customer ordering per location (repeat last order, change/cancel until confirmed), owner order inbox by day with quick confirm, status flow, new/edit order, paste from WhatsApp (reads quantities and units, learns local item names)
 4. **Daily order sheet** ✅ items × locations grid like the paper order book (tap to tick packed), per-location packing checklist, totals by item, A3 landscape print (optionally with every item as blank rows)
-5. **Billing** ✅ invoices from delivered orders (one per location and day, delivered quantities and rates editable), numbering that continues the old app (KRS-2026/27/5733…), A4 print / save as PDF, send on WhatsApp, cash invoices paid on delivery, payments, money owed, account statements (owner and customer)
+5. **Billing** ✅ invoices from delivered orders (one per location and day, delivered quantities and rates editable), numbering that continues the old app (KRS-2026/27/5733…), A4 print / save as PDF, send on WhatsApp, cash invoices paid on delivery, payments, money owed, account statements (owner only)
 6. **Finish** ✅ reports (sales by day, customer, item, payments, CSV export), settings (business details, next invoice number, expiry warning, demo reset), printable customer rate sheet, billing on the Today dashboard, phone check of every page, [demo walkthrough](docs/demo-walkthrough.md)
 
 ## Before going live
